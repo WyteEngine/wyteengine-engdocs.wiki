@@ -1,13 +1,11 @@
-# Wyte Engine の Wiki へようこそ！
+# Welcome to the Wyte Engine wiki!
 
-<strong>Note: I'm sorry there are only Japanese documents of Wyte Engine. <br/>
-If you help me with writing English one, I very welcome you!</strong>
+<strong>日本語ページは[こちら](https://github.com/WyteEngine/WyteEngine/wiki)</strong>
 
-Wyte Engine は， Unity 上で構築された，2Dで，横視点なアクションアドベンチャーゲーム，あるいはアクションRPGゲームのためのエンジンです．
+Wyte Engine is an engine for 2d-horizontal platform action-adventure or action-RPG which is built on Unity.
 
-Unity 2017.3 以降で，なおかつ .NET 4.6 の有効化が必要です． 
+To use this engine, Unity 2017.3 or later and .NET 4.6 activation are required.
 
-Wyte Engine自体，まだアルファ版の開発段階です．ドキュメンテーションが若干遅れる可能性もあることをご了承ください．また，未実装の機能やAPIは `(未実装)`
- と表記されています．
+Wyte Engine itself is still in development stage yet. Please note that documentation process will be delayed.
 
-右のメニューから各ページに移動できます．
+You can go to each page on the right menu.
