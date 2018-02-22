@@ -1,6 +1,6 @@
 # Welcome to the Wyte Engine wiki!
 
-<strong>日本語ページは[こちら](https://github.com/WyteEngine/WyteEngine/wiki)</strong>
+[日本語](https://github.com/WyteEngine/WyteEngine/wiki) ・ **English**
 
 Wyte Engine is an engine for 2d-horizontal platform action-adventure or action-RPG which is built on Unity.
 
