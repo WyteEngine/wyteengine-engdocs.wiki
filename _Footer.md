@@ -1,1 +1,1 @@
-(C)2017-2018 Project Wyte
+(C)2017-2018 Project Wyte [日本語](https://github.com/WyteEngine/WyteEngine/wiki) ・ **English**
