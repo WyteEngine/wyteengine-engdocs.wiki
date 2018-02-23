@@ -1,11 +1,10 @@
-Wyte Engine において，スプライト(Sprite) はアニメーションをサポートする描画可能オブジェクトを指します．
+In Wyte Engine, sprites are drawable objects which support animation.
 
-Unity のスプライト機能を活用し， Wyte Engine で提供される `WyteAnimation` APIを使用して，統合的なアニメーション機能をサポートします．
+They use unity's sprite system and you can use sprite animation easily through `WyteAnimation` API.
 
-## レンダリング
+## Rendering
 
-次に示す， WyteAnimation をサポートするいくつかの要素を用いて，スプライトをレンダリングします．
+The engine renders sprite with the following components:
 
-- `SpriteEntity` : Entity実装
-- `SpriteTile` : (未実装)Tilemap用タイルとして実装されるスプライト．
-
+- `SpriteEntity` : Entity Implementation
+- `SpriteTile` : (Unimplemented) Tilemap Tile Implementation
