@@ -1,5 +1,5 @@
-# 機能
-- [フラグ管理](フラグ管理システム)
+# Features
+- [Flag Manager](フラグ管理システム)
 - [スプライト](スプライト)
 - [Wyte Animation](Wyte-Animation)
 - [エンティティ](エンティティ)
