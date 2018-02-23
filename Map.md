@@ -1,8 +1,11 @@
-Wyte Engine上でプレイヤーが冒険する舞台となるのが，マップです．
-マップは，Unity 2017.2から標準提供される `TileMap` コンポーネントを使用します．
+On wyte engine, players adventure on the map.
 
-加えて， Wyte Engine で提供される `MapProperty` コンポーネントをアタッチして，マップのメタデータ設定を行います．
+Wyte Engine has very useful map manager.
 
-このようにして出来上がったマッププレハブを `MapManager` に登録することで，スクリプトからのマップ遷移をサポートします．
+Map uses `TileMap` component from Unity 2017.2.
 
-Unity Technologiesが提供する 2d-extra パッケージに含まれる， `TerrainTile` をカスタムしたオートタイルおよび，Wyte Engineが提供するスプライトシステムを利用できるカスタムタイル(未実装)をバンドルします．
+Additionally, you can set metadatas of maps by attaching `MapProperty` components provided by Wyte Engine to your map gameObject.
+
+Finally, you can move maps via scripts by registering your map data.
+
+Wyte Engine bundles a customized auto-tile named `TerrainTile` from Unity Technologies and customized tile which can use Wyte Animation (unimplemented).
