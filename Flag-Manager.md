@@ -1,22 +1,19 @@
-フラグは，ゲームの進行状態などを管理するための便利なシステムです．
+Flag manager is a useful system to manage statuses of game.
 
-他社の多くのゲームにも，フラグ管理機能が備わっています．
+Many games from other companies also have flag manager.
 
-Wyte Engine のフラグは文字列をキーとして持つ`bool`値です．
+Flag system of Wyte Engine uses string and boolean pairs.
 
-## フラグの種類
-Wyte Engine では，3種類のフラグが存在します．
+## Kinds of flags
+You can use 3 kinds of flags in Wyte Engine.
 
-### フラグ
-基本的なフラグです．セーブデータに保存され，恒久的に機能します．
+### Flags
+They are normal flags. They are saved to file and live permanently.
 
-ストーリーの進行など，セーブされるべきフラグとして使用します．
+You should use them for statuses to be saved such as story event.
 
-### スキップフラグ
-セーブデータに保存されず，ゲームプレイ中のみ保持されるフラグです．
+### Skip Flags
+They are not saved in data file and available only during gaming.
 
-ボス再戦時のイベントスキップなどに効果的です．
-
-### エリアフラグ
-スキップフラグの一種で，マップの遷移時に破棄されるフラグです．
-
+### Area Flags
+They have behaviours as same as skip flags and they are destroyed when the engine transitions maps.
