@@ -1,11 +1,6 @@
 # Features
-<<<<<<< HEAD
-- [Flag-Manager](Flag-Manager)
-- [Sprite](Sprite)
-=======
-- [Flag Manager](フラグ管理システム)
-- [スプライト](スプライト)
->>>>>>> 47188962ba97e3fa4af9d92d246eb2d115df7eb7
+- [Flag Manager](Flag-Manager)
+- [スプライト](Sprite)
 - [Wyte Animation](Wyte-Animation)
 - [Entity](Entity)
 - [Map](Map)
