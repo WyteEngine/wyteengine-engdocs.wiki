@@ -1,6 +1,6 @@
 # Features
 - [Flag Manager](Flag-Manager)
-- [スプライト](Sprite)
+- [Sprite](Sprite)
 - [Wyte Animation](Wyte-Animation)
 - [Entity](Entity)
 - [Map](Map)
