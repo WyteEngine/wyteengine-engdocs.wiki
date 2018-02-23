@@ -1,5 +1,5 @@
-Wyte Animation は， WyteEngine が提供するスプライトのためのシンプルな機能です．
+Wyte Animation is a simple feature for sprite provided by Wyte Engine.
 
-従来， WyteEngine では，アニメーションにUnity標準のMecanim機能を使用していました．しかし，この機能はスプライトアニメーションの実現のためにはあまりにも高機能すぎて使いづらいものでした．
+Until now, Wyte Engine used unity's Mecanim animation system. But this was too hard to use because it was too hig functionality to realize sprite animation.
 
-Wyte Animation は，スプライトのためのシンプルなアニメーション機能です．専用アセットを作り， `AnimationManager` に登録するだけで，スプライト機能をもつあらゆるオブジェクトで共通して利用できます．
+The new Wyte Animation is simple animation feature for sprite. You can common use it for all objects with sprite feature just by making a special asset and registering it to `AnimationManager`.
