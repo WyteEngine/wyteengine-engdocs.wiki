@@ -1,15 +1,15 @@
-エンティティ(Entity) は，画面内をピクセル単位で自由に移動可能で，なおかつ特別なプログラムを持つことができるオブジェクトです．
+Entities are objects which can move inside the screen freely in pixel and can have special functions.
 
-Entity は，プレイアブルキャラクターやNPCといったキャラクターから，仕掛け，イベントトリガーなど多目的に使用されるので，ゲームの中枢を担うオブジェクトともいえます．
+You can also say that entities are objects that is the core of the game because they uses as characters such as PC & NPC, tricks, event triggers etc.
 
-次に示すEntityが実装されます．Entityクラスは基本的に接尾語としてEntityをつけますが，歴史的経緯のためにつかないものもあります．
+The following entities will be implemented. Entity classes are basically added 'Entity' as a suffix but some one aren't it because of historical reasons.
 
-|クラス名|説明|
+|Name|Description|
 |----|----|
-|Entity|全てのEntityの基底クラス．|
-|SpriteEntity|スプライトを描画するエンティティ．|
-|LivableEntity|重力の影響を受ける SpriteEntity．|
-|FlyableEntity|(未実装)飛行できる LivableEntity．|
+|Entity|A base class of all entities.|
+|SpriteEntity|A entity which can render sprite.|
+|LivableEntity|A SpriteEntity which affected by gravity.|
+|FlyableEntity|(unimplemented)A flyable LivableEntity．|
 |NpcBehaviour|NPC．|
-|PlayerController|プレイアブルエンティティ．|
-|EnemyEntity|(未実装)敵対エンティティ．|
+|PlayerController|A playable LivableEntity．|
+|EnemyEntity|(unimplemented)Aggressive LivableEntity．|
