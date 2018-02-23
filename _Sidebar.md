@@ -1,16 +1,16 @@
-# 機能
-- [フラグ管理](フラグ管理システム)
-- [スプライト](スプライト)
+# Features
+- [Flag-Manager](Flag-Manager)
+- [Sprite](Sprite)
 - [Wyte Animation](Wyte-Animation)
-- [エンティティ](エンティティ)
-- [マップ](マップ)
-- [コンポーネント](Components)
+- [Entity](Entity)
+- [Map](Map)
+- [Components](Components)
 - [Novel Script](Novel-Script)
 
 # [API](api)
 - [Scripting API](Novel-Scripting-API)
 
-  - [ビルトインコマンド](Novel-Statement)
+  - [Builtin Commands](Novel-Statement)
   - [Player](Player-API)
   - [Interface](Interface-API)
   - [Camera](Camera-API)
