@@ -10,6 +10,6 @@ The following entities will be implemented. Entity classes are basically added '
 |SpriteEntity|A entity which can render sprite.|
 |LivableEntity|A SpriteEntity which affected by gravity.|
 |FlyableEntity|(unimplemented)A flyable LivableEntity．|
-|NpcBehaviour|NPC．|
+|NpcBehaviour|A NPC．|
 |PlayerController|A playable LivableEntity．|
 |EnemyEntity|(unimplemented)An aggressive LivableEntity．|
