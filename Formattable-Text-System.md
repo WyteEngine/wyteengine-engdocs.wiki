@@ -164,11 +164,11 @@ Example:
 
 ```cs
 var text = new TextComponentBuilder()
-           .Text("私の名前は")
+           .Text("My name is")
            .Color(Color.red)
            .Bold()
-           .Text("太郎")
+           .Text("John")
            .Reset()
-           .Text("です．")
-           .Finish(); // TextComponent 型ができる
+           .Text(".")
+           .Finish(); // Create TextComponent
 ```
