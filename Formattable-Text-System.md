@@ -73,14 +73,14 @@ We will show the example usage.
 
 ## TextComponent
 
-TextComponentは，C#から利用できる，FTSの実装です．
+TextComponent is an C# implementation of FTS.
 
-TextComponent クラスは，コンストラクターにて上記の装飾コマンドをコンパイルすることで，装飾済みの文字列データ，あるいは装飾された文字列の，文字単位の配列を取得するための API を提供します．
+TextComponent class provides API to get formatted string data or formatted text object. You can use it by compiling the above commands in the constructor.
 
-### TextComponent メソッド
+### TextComponent Method
 
 #### string ToString();
-Unityのリッチテキストに対応した形式でコンパイルされた文字列を返します．
+Return the string compiled to Unity-compatible rich text.
 
 ```cs
 var text = new TextComponent("千年に　一度の夜　$b;$c=yellow;七色の光　$r;空を重ねし時　人々は $b;キセキの夢$r;を 見るだろう");
@@ -92,13 +92,14 @@ Debug.Log(text.ToString());
 
 ```cs
 var uiText = GetComponent<Text>();
-uiText.text = TextComponent.Parse("$c=orange;イ$c=yellow;ロ$c=purple;ド$c=#ff80ff;リ$c=green;ミ$c=#ff88c8;ド$c=red;リ");
+uiText.text = TextComponent.Parse("$c=orange;R$c=yellow;a$c=purple;i$c=#ff80ff;n$c=green;b$c=#ff88c8;o$c=red;w");
 ```
 
-### TextComponent プロパティ
+### TextComponent Properties
 
 #### TextElement[] Elements;
 コンパイルされたテキストの要素配列を取得します．
+Get an array of compiled text elements.
 
 ```cs
 uiText.text = "";
@@ -115,9 +116,9 @@ foreach (var te in tc.Elements)
 ```
 
 ### TextElement
-FTS における，装飾情報などを含むテキストデータを持ちます．
+This class have text data which contains format etc in FTS.
 
-型定義は以下の通りです．
+Show the type definitions to below.
 
 ```cs
 public struct TextElement
@@ -134,31 +135,32 @@ public struct TextElement
     public override string ToString() { /*·_·*/ }
 }
 ```
-
-また，TextComponentをC#で安全かつ確実に構築するためのヘルパークラスがあります．
+There is a helper class to construct TextComponent safely and easily in C#.
 
 ### TextComponentBuilder
 
-TextComponentBuilderは，メソッドチェーンを用いてTextComponentを構築することができます．
+(Not implemented)
 
-#### メソッド
+You can use it to construct a TextComponent with method-chain.
 
-|メソッド|説明|
+#### Method
+
+|Method|Description|
 |---|---|
-|TextComponentBuilder Text(string text);|プレーンテキストを設定します．|
-|TextComponentBuilder Bold();|太字を設定します．|
-|TextComponentBuilder Italic();|斜体を設定します．|
-|TextComponentBuilder Color(UnityEngine.Color col);|色を設定します．|
-|TextComponentBuilder Color(string col);|色を設定します．|
-|TextComponentBuilder Size(int size);|サイズを設定します．|
-|TextComponentBuilder Reset();|設定をリセットします．|
-|TextComponentBuilder Wait(float time);|ウェイト値を設定します．|
-|TextComponentBuilder Nod();|プロンプトを設定します．|
-|TextComponentBuilder Speed(float time);|表示スピードを設定します．|
-|TextComponentBuilder Variable(string name);|変数展開を設定します．|
-|TextComponent Finish();|TextComponent に変換する．|
+|TextComponentBuilder Text(string text);|Set plain text.|
+|TextComponentBuilder Bold(bool on = true);|Set bold.|
+|TextComponentBuilder Italic(bool on = true);|Set italic.|
+|TextComponentBuilder Color(UnityEngine.Color col);|Set a color.|
+|TextComponentBuilder Color(string col);|Set a color.|
+|TextComponentBuilder Size(int size);|Set a size.|
+|TextComponentBuilder Reset();|Reset all setting.|
+|TextComponentBuilder Wait(float time);|Set a waiting time.|
+|TextComponentBuilder Nod();|Set nod point.|
+|TextComponentBuilder Speed(float time);|Set the display speed multiplier．|
+|TextComponentBuilder Variable(string name);|Embed a value of a variable.|
+|TextComponent Finish();|Convert to TextComponent.|
 
-イメージ:
+Example: 
 
 ```cs
 var text = new TextComponentBuilder()
