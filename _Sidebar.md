@@ -6,6 +6,7 @@
 - [Map](Map)
 - [Components](Components)
 - [Novel Script](Novel-Script)
+- [Formattable Text System](Formattable-Text-System)
 
 # [API](api)
 - [Scripting API](Novel-Scripting-API)
