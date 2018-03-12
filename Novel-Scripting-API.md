@@ -11,3 +11,4 @@ WyteEngine Novel Scripting APIは，あらゆるイベントの演出を，強�
 - [Audio API](Audio-API) - オーディオ制御
 - [Flag API](Flag-API) - フラグ管理
 - [Item API](Item-API) - アイテム管理
+- [Device API](Device-API) - デバイス間の差異を吸収するためのAPI
