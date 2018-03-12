@@ -67,7 +67,7 @@ We will show the example usage.
 ```
 : "There is a dusty PC."
 : "I turned on it."
-: "$spd=0;A night in 1000 years. When 　$b;$c=yellow;seven rays　$!c; overlap in the sky, people will see $b;the dream of miracles$!b;."
+: "$spd=0;A night in 1000 years. When 　$b;$c=yellow;seven rays　$!c$!b; overlap in the sky, people will see $b;the dream of miracles$!b;."
 : "$spd=0;Source: The Mystery of The Seven-color Meteor Shower"
 ```
 
