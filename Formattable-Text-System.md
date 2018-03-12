@@ -34,7 +34,7 @@ You can specify the size of text by integer value.
 ### Variable
 Syntax: `$var=name;`
 
-You can display the variable value. Also check [Variables of formatting command](Variables of formatting command).
+You can display the variable value. Also check [Variables of formatting command](Variables-of-formatting-command).
 
 ### Reset
 Syntax: `$r;`
