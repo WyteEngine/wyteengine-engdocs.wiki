@@ -83,12 +83,12 @@ TextComponent class provides API to get formatted string data or formatted text 
 Return the string compiled to Unity-compatible rich text.
 
 ```cs
-var text = new TextComponent("千年に　一度の夜　$b;$c=yellow;七色の光　$r;空を重ねし時　人々は $b;キセキの夢$r;を 見るだろう");
+var text = new TextComponent("A night in 1000 years. When 　$b;$c=yellow;seven rays　$!c; overlap in the sky, people will see $b;the dream of miracles$!b;.");
 Debug.Log(text.ToString());
 ```
 
 #### static string Parse(string text);
-指定したコマンド文字列をコンパイルし，Unityのリッチテキストに対応した形式で返します．
+Compile the specified command string and return unity-compatible it.
 
 ```cs
 var uiText = GetComponent<Text>();
@@ -98,7 +98,6 @@ uiText.text = TextComponent.Parse("$c=orange;R$c=yellow;a$c=purple;i$c=#ff80ff;n
 ### TextComponent Properties
 
 #### TextElement[] Elements;
-コンパイルされたテキストの要素配列を取得します．
 Get an array of compiled text elements.
 
 ```cs
