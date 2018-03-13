@@ -1,58 +1,58 @@
-ランタイム上で既に定義されているコマンド．主に制御構文を含みます．
+These are runtime defined commands including control syntax.
 
 ### `+goto <#label>`
-指定したラベルにジャンプする．
+Jump to the specified label.
 
-例
+e.g.
 ```
-:やあ！僕はNovelだよ！
+:"Hello！ I'm Novel!"
 +goto #jump
-:この部分は実行されないよ！
+:"This will not be executed!"
 
 #jump
-:この部分は実行されるよ！
+:"This will be executed!"
 ```
 
 ### `+gosub <#label>`
-指定したラベルのサブルーチンを呼ぶ．
-後述の return コマンドで元に戻る．
+Call a sub routine of the specified label.
+Back to use return command (see below)
 
 ### `+return`
-サブルーチンの実行を完了し， 呼び出し元まで戻る．
+Finish sub routine and back to the before location.
 
-例
+e.g.
 ```
-:また会ったね！Novelだよ！
+:"I see you again!"
 +gosub #sub
-:上であいうえお！って喋ったよ！
+:"I said ABC!"
 +end
 
 #sub
-    :あいうえお！
+    :ABC!
 +return
 ```
 
 ### `+wait <time>`
-timeに指定した秒単位の時間だけ，待機する．
+Wait during the specified time.
 
-例
+e.g.
 ```
-:また君じゃないか！僕のことが好きなのかい？
+:"You again! You love me, don't you?"
 +wait 5
-:何か言ってよ...(´・ω・`)
+:"Why didn't you say anything... :("
 ```
 
 ### `+end`
-スクリプトの実行を停止する．
+End the script.
 
 例
 ```
-:やあ僕のハｎ
+:"Hello! My hon---"
 +end
 ```
 
 ### `[sprite_tag]+debug [args...]`
-任意のタグと引数をそのまま，Unity コンソールに出力するデバッグコマンド． Wyte Engine 開発者向けデバッグコマンドなので，実用性はない．
+A debug command to output any tags and arguments to unity console.
 
 例
 ```
