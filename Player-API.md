@@ -1,24 +1,23 @@
-Player API は，プレイヤーの制御機能を提供します．
+Player API provides player control.
 
 ### `+pshow`
-プレイヤーエンティティを表示します．
+Show the player entity.
 
 ---
 
 ### `+phide`
-プレイヤーエンティティをかくします．
+Hide the player entity.
 
 ---
 
 ### `+pfreeze <on/off>`
-プレイヤーの操作が可能かどうか設定します．
+Set player freeze state.
 
-onのとき操作を受け付けない状態に，offのとき操作を受け付ける状態になります．
+Player can't move if on and can move if off.
 
 ---
 
 ### `+freeze <on/off>`
-エンティティが動けるかどうか設定します．
+Set all entities freeze state.
 
-onのとき動けない状態に，offのとき動ける状態にします．
-
+Entities can't move if on and can move if off.
