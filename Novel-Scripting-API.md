@@ -1,14 +1,14 @@
-WyteEngine Novel Scripting APIは，あらゆるイベントの演出を，強力で，なおかつシンプルに実装できるようデザインされたAPIです．
+WyteEngine Novel Scripting API is a designed API to implement any performance powerfully and simply.
 
 ----
 
-- [ビルトインコマンド](Novel-Statement) - Novel のビルトインコマンド
-- [Player API](Player-API) - プレイヤー制御
-- [Interface API](Interface-API) - インターフェイス遷移，制御
-- [Camera API](Camera-API) - カメラ制御
-- [Map API](Map-API) - マップ制御
-- [Sprite API](Sprite-API) - スプライト管理，制御
-- [Audio API](Audio-API) - オーディオ制御
-- [Flag API](Flag-API) - フラグ管理
-- [Item API](Item-API) - アイテム管理
-- [Device API](Device-API) - デバイス間の差異を吸収するためのAPI
+- [Builtin Command](Novel-Statement) - Builtin command for Novel
+- [Player API](Player-API) - Player Control
+- [Interface API](Interface-API) - Interface Transition
+- [Camera API](Camera-API) - Camera Control
+- [Map API](Map-API) - Map Control
+- [Sprite API](Sprite-API) - Sprite Management and Control
+- [Audio API](Audio-API) - Audio Control
+- [Flag API](Flag-API) - Flag Management
+- [Item API](Item-API) - Item Management
+- [Device API](Device-API) -  API for responding differences of between devices
