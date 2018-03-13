@@ -1,10 +1,12 @@
 # WyteEngine API
 
-WyteEngine 上での開発のために用意された API には，2つあります．
+There are two kinds of API for WyteEngine development.
 
-1つは Unity MonoScript 用の C# API， もう1つは Novel Scripting APIです．
+One is C# API for Unity MonoScript and the other is Novel Scripting API.
 
-C# API は， WyteEngine の拡張のために存在します． Novel Scripting API は，演出のための Novel コマンドとして実装された API です．
+C# API is for extension of WyteEngine. Novel Scripting API is implemented API as Novel command for performance.
+
+Novel Scripting API is a implemented API as Novel command for performance.
 
 - [Novel Scripting API](Novel-Scripting-API)
 - [C# Extension API](CSharp-Extension-API)
