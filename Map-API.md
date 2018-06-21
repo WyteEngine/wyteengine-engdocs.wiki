@@ -1,4 +1,4 @@
-マップ APIは，マップの遷移コマンドを提供します．
+Map API provides a map navigation command.
 
 ### `+move <map_id>`
-`map_id` で指定したマップに移動します．
+Move to the map of the id.
