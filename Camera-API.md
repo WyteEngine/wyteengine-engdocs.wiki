@@ -1,9 +1,9 @@
-Camera APIは，カメラをプレイヤーに追従させたり，あるいは自由制御できるようにする機能を提供します．
+Camera API provides the camera control.
 
 ### `+playercamera`
-カメラをプレイヤーエンティティに追従させるよう設定します．
+Set a camera to follow the player.
 
 ---
 
 ### `+freecamera <x>, <y>`
-カメラを指定した座標に追従させるよう設定します．
+Fix a camera position.
