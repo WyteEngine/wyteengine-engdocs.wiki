@@ -16,6 +16,7 @@
   - [Interface](Interface-API)
   - [Camera](Camera-API)
   - [Map](Map-API)
+  - [Tile](Tile-API)
   - [Sprite](Sprite-API)
   - [Audio](Audio-API)
   - [Flag](Flag-API)
