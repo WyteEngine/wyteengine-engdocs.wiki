@@ -1,28 +1,48 @@
-全てのSprite APIでは， `<sprite_tag>` 部分を代わりに第一引数に設定することができます．
+You can specify `<sprite_tag>` as a first parameter in all Sprite API.
 
-例:
+You can control the player entity if you specify `player` as a parameter of `sprite_tag`.
+
+
+e.g.
 ```
 +spset boy, "entity.npc.boy.stay", 0, 0
 
-// 次の2行は同義．
+// These are same each other.
 boy+spofs 40, 0
 +spofs boy, 40, 0
 ```
 
 ----
 
-## リファレンス
+## References
 
-**_<font color="red">この API は策定段階のものです．現在の仕様とは大きく異なりますのでご注意ください．_**
+### `+spset <sprite_tag>, <char_id>[, <x>, <y>]`
 
-### `<sprite_tag>+spset <id>, [<x>, <y>]`
-スプライトを設置します． id はそのスプライトのアニメーションID， xとyはそれぞれ位置です．デフォルトで0, 0に移動します．
 
-### `<sprite_tag>+spofs <x>, <y>[, <time>[, <linear/easein/easeout/easeinout>]]`
-スプライトを移動します． time を指定すると補完移動を行います．第4引数の値によって移動方法を変更できます．デフォルトはlinearです．
+Create a sprite with `sprite_tag`. You specify a sprite animation which is registered to the manager.
+You can also specify x and y to set a default position.
+
+### `+spsetf <sprite_tag>, <char_id>[, <x>, <y>]`
+
+Create a sprite without the gravity.
+
+### `<sprite_tag>+spofs <x>, <y>`
+
+Change a position of the sprite.
+
+### `<sprite_tag>+spchr <char_id>`
+
+Change a character of the sprite.
+
+### `<sprite_tag>+spevent <label>`
+
+Set a label of the event to execute for the sprite.
+
+### `<sprite_tag>+spwalk <distance>, <time>`
+
+Let the sprite walk. Unit of the `time` parameter is second. If the sprite supports walking motion, it will navigate to the walking animation.
+
 
 ### `<sprite_tag>+spclr`
-スプライトを削除します．
 
-### `<sprite_tag>+speve <on/off>[, <label>, <mode>]`
-スプライトにイベントを登録します．
+Delete the sprite.
