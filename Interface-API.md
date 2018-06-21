@@ -1,43 +1,39 @@
-メッセージウィンドウや選択肢ウィンドウなど，UIの表示切り替えを実現します．
+This API provides controlling user interfaces such as message windows and selector windows.
 
 ### `[sprite_tag]+say <text>`
-textをメッセージボックスで出力する．sprite_tagが指定されると，そのEntityのセリフとして表示する．
-`[sprite_tag]:<text>` という風に書くこともできる．
+Output text to the message box. If you specify sprite_tag, display as the entity.
+
+You can also write like `[sprite_tag]:<text>`.
 
 ----
 
 ### `+yesno [goto/gosub,] <yes>　,<no>`
-(未実装)
+(Not implemented)
 
-選択肢を表示する．
-
-goto/gosub はそれぞれジャンプかサブルーチン呼び出しかを指定する．省略時はgoto．
-
-`yes` `no` にそれぞれラベルを指定する． 空欄の場合はジャンプしない．
+Display the yes/no selector.
 
 ----
 
 ### `+shop <shopId>`
-(未実装)
+(Not implemented)
 
-ショップUIを表示する．
-
+Display the market UI.
 ----
 
 ### `+fade [[<in/out>, ]<time>]`
-フェードを行います．
+Do the fade effect.
 
-`in/out` はそれぞれフェードイン，フェードアウトの指定．
-`time` にはフェードにかける時間を秒単位で指定します．
+Specify `in` if you want to do fade-in and specify `out` if you want to do fade-out.
 
-`in/out` は省略可能で，省略時inになります．
-`time` も省略可能(省略時1秒)ですが， その場合は `in/out` も省略しなければなりません．
+Specify a time in second units to fade to the `time` parameter.
 
-フェードが終わるまでの間同期を取ります．
+`in/out` is omittable and `in` is the default value.
+
+`time` is also omittable and the default value is 1s but you have to omit `in/out`.
+
+This command syncs until fading is finished.
 
 ----
 
 ### `+fadeasync [[<in/out>, ]<time>]`
-フェードを行います．こちらはフェード時に同期をとりません．
-
-引数は `fade` コマンドと同様です．
+Do the fade effect. This command doesn't sync.
