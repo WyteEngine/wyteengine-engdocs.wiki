@@ -1,9 +1,7 @@
-タイルマップ上のタイルを変更したり、判定したりするための API セットです。
-
-## リファレンス
-
-このAPIでは、 TileAPI コンポーネントに登録したIDとタイルを使用します。
 Tile API provides a interactive access between tilemaps to novel script.
+
+## References
+
 
 You must specify positions in tile units.
 
