@@ -1,19 +1,23 @@
-Novel Script(ノベルスクリプト) は，シナリオのために作られた，新しいスクリプト言語です．
-セリフの表示から，シーンの制御まで，Wyte Engineの様々な機能を，軽量なソースコードで記述できます．
+
+Novel Script is a new script language to write stories.
+You can program any events in very simple source code.
 
 例えば，セリフを表示するだけならば，
 
-```
-:おはよう、みんな！
-```
-これだけでokです．また，次のように書くこともできます．
+For example, to display a message, write only
 
 ```
-+say おはよう、みんな！
+:"Hello, everyone!"
 ```
 
-基本的には，上述のように `+` から始まる，コマンド文を並べて書きます． セリフを表示する `say` コマンドは特別に， `:<セリフ>` といった形での記法が使えます．
+This line can be replaced to
 
-また，コマンドによっては `villager1:見慣れないやつだな。` のように， `:` `+` で始める前に文字列を指定する必要もあります．ここで指定した文字列は，内部的に **スプライトタグ** と呼ばれます．
+```
++say "Hello, everyone!"
+```
 
-スクリプティング API のリファレンスは， [こちら](Novel-Scripting-API) からどうぞ．
+Basically, you write commands started with `+`. However, you can write simply `:<text>` instead if you use a message command `say`.
+
+Then, you sometimes need specify string before `:` and `+`. The string is called **Sprite Tags** internally.
+
+See [here](Novel-Scripting-API) to check Scripting API.
