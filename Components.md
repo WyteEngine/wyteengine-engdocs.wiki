@@ -28,7 +28,7 @@ PlayerCamera provides APIs to change a camera mode searching player or fixing to
 ### KeyBinding
 KeyBinding manages key configs to play and provides APIs.
 
-## マネージャー
+## Manager
 
 Manager classes are components to manage and use resources.
 
