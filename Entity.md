@@ -12,4 +12,3 @@ The following entities will be implemented. Entity classes are basically added '
 |FlyableEntity|(unimplemented)A flyable LivableEntity．|
 |NpcBehaviour|A NPC．|
 |PlayerController|A playable LivableEntity．|
-|EnemyEntity|(unimplemented)An aggressive LivableEntity．|
