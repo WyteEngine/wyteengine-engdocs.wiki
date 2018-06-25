@@ -1,56 +1,61 @@
-Wyte Engineは，Unityで利用できる多くのコンポーネントを提供します． `GameObject` にアタッチして利用します．
+Wyte Engine provides lots of components for unity. You attach them to GameObjects.
 
-## ベースクラス
-ベースクラスは，Wyte Engine コンポーネントの派生元となるクラスです．各種マネージャーへのアクセスを容易にしたり，複数コンポーネントが同時に存在しないようにすることができます．
+## Base Class
+
+The base class is a derived class of all Wyte Engine components.
 
 - BaseBehaviour
-  - すべての Wyte Engine コンポーネントが継承するコンポーネントです．
+  - All Wyte Engine classs should extend this class.
 - SingletonBaseBehaviour<T>
-  - このクラスを継承したコンポーネントは，ゲーム上で一つだけ存在できます． static プロパティ `Instance` を介することで，容易にコンポーネントにアクセスできます．
+  - This class extends `BaseBehaviour`. If your class extend this class, it can exist only one. Then, you can access your component via a static property `Instance`.
 
-## エンジン
-Wyte Engineの様々な挙動を実現するための重要なシステム コンポーネントです．
+## Engine
+
+Engines are important system components for several behaviours of Wyte Engine.
 
 ### GameMaster
-Wyte Engineのイベント起動，プレイヤー管理，セーブデータ管理などを行います．Wyte Engineのゲームを起動させる重役です．
+GameMaster is one of system components to start events and manage players and savedatas. It is a bootstrap of Wyte Engine.
 
 ### EventController
-Novel スクリプトの読み込み，実行を行います．
+EventController loads novel scripts and run them.
 
 ### ScreenshotHandler
-F2 キーでスクリーンショットを取る機能があります．シーンに配置するだけでスクリーンショット機能を実現します．
+If you place this component into the scene, you can take a screenshot by pressing F2.
 
 ### PlayerCamera
-プレイヤーの追尾，あるいは自由視点に切り替えられるカメラ機能を提供します．
+PlayerCamera provides APIs to change a camera mode searching player or fixing to any position.
 
 ### KeyBinding
-ゲームプレイに使用するキーコンフィグの管理，API提供を行います．
+KeyBinding manages key configs to play and provides APIs.
 
 ## マネージャー
-マネージャーは，Wyte Engine上でリソースを効率よく管理し，利用するためのコンポーネントです．
+
+Manager classes are components to manage and use resources.
 
 ### MusicManager
-Music ManagerはBGMを管理します．音源にはUnityがサポートするあらゆる形式が利用できます(例: mp3, ogg, mod)
-IDと紐付けて管理し，スクリプトから呼び出すことができます．
+MusicManager manages BGM. You can use any sound formats which is supported by Unity (such as mp3, ogg and mod).
+You can bind id to the music and can use on scripts.
 
-### SfxManager
-Sfx Manager は効果音を管理します．Music Managerと同様，Unityがサポートするあらゆるサウンドを利用できます．
-IDと紐付けて管理し，スクリプトから呼び出すことができます．
+### SfxManagery
+SfxManager manages sound fx. Same as MusicManager, you can use any Unity-compatible sounds.
+You can bind id to the music and can use on scripts.
 
 ### MapManager
-Map Managerは，Wyte Engineにおけるマップの管理，遷移をサポートします．
+MapManager supports map management and navigating on Wyte Engine.
 
 ### FlagManager
-Flag Managerは，イベントのためのフラグの管理をサポートします．
+FlagManager supports flag management for events.
 
 ### AnimationManager
-Animation Managerは，Wyte Animation機能に基づくアニメーションデータの管理を行います．
+Animation Manager manages animation datas for Wyte Animation.
 
 ### NpcManager
-NPC Managerは，スクリプトから生成可能なNPC，あるいはマップ上のNPCを管理します．また，スクリプト上からランタイムにNPCを生成し，また破棄するためのAPIを提供します．
+NPCManager manages NPCs which is summoned from scripts or maps and provide api to create and destroy NPCs.
 
-## ヘルパー
-エンジンの機能実現のために補助的に関わるコンポーネントです．
+## Helper
+
+Helpers are classes to support engine.
 
 ### PixelPerfectCamera
-ドット絵のような，引き伸ばしを慎重に行わないと汚くなってしまう画像に配慮して，カメラの解像度を自動調整するシステムです．ドット絵メインのゲームのために欠かせません．
+
+PixelPerfectCamera is a system to make the camera pixel-perfect.
